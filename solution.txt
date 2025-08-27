@@ -1,0 +1,17 @@
+1.length of a sentenece
+step1:craete a container to hold the sentenece
+step2:carete a container to hold sentenece conut
+step3:read sentenece character by character and add one to sentenece conut
+step4:print sentenece conut
+
+2.number of word in sentenece
+step1:craete a container to hold the sentenece
+step2:carete a container to hold word conut
+step3:read sentenece character by character,when you get singel sepace character add one to word conut
+step4:print word conut
+
+3.number of vowels in the word
+step1:craete a container to hold the sentenece
+step2:craete a containerto hold vowels character 
+step3:carete a container hold vowels conut
+step4:read sentenece character by character,and 
